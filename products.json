@@ -150,7 +150,7 @@
       },
       {
         "name": "Pocket Games",
-        "price": 126,
+        "price": 127,
         "stock": "In Stock",
         "url": "https://pocketgames.com.au/products/pokemon-tcg-mega-brave-m1l-booster-box-booster-pack",
         "stockCheckStatus": "verified",
@@ -216,7 +216,7 @@
       {
         "name": "PokéBox",
         "price": 4.99,
-        "stock": "Sold Out",
+        "stock": "In Stock",
         "url": "https://www.pokebox.com.au/products/mega-brave-m1l-booster-pack-japanese-pokemon-tcg",
         "stockCheckStatus": "verified",
         "checkedAt": "2026-12-01"
@@ -664,7 +664,7 @@
       },
       {
         "name": "Gameology",
-        "price": 113,
+        "price": 114,
         "stock": "In Stock",
         "url": "https://www.gameology.com.au/products/pokemon-tcg-30th-celebration-booster-bundle",
         "stockCheckStatus": "verified",
@@ -790,8 +790,8 @@
     "retailers": [
       {
         "name": "Light of Cards",
-        "price": 85,
-        "stock": "In Stock",
+        "price": 86,
+        "stock": "Sold Out",
         "url": "https://lightofcards.com.au/products/sealed-pokemon-tcg-ninja-spinner-m4-japanese-booster-box",
         "stockCheckStatus": "verified",
         "checkedAt": "2026-12-01"
