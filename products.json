@@ -665,7 +665,7 @@
       {
         "name": "Gameology",
         "price": 137,
-        "stock": "Sold Out",
+        "stock": "In Stock",
         "url": "https://www.gameology.com.au/products/pokemon-tcg-30th-celebration-booster-bundle",
         "stockCheckStatus": "verified",
         "checkedAt": "2026-12-17"
@@ -909,7 +909,7 @@
       {
         "name": "Gameology",
         "price": 76,
-        "stock": "Sold Out",
+        "stock": "In Stock",
         "url": "https://www.gameology.com.au/products/pokemon-tcg-mega-symphonia-booster-box-m1s-japanese",
         "stockCheckStatus": "verified",
         "checkedAt": "2026-12-17"
